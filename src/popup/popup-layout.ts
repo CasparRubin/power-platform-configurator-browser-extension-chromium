@@ -49,7 +49,8 @@ export const SETTINGS_CHOICE_LABEL_CLASS = "text-sm font-medium leading-snug";
 
 export const SETTINGS_CHOICE_DESCRIPTION_CLASS = "text-xs leading-relaxed text-muted-foreground";
 
-export const SETTINGS_CHOICE_RADIO_CLASS = "mt-0.5 h-4 w-4 shrink-0";
+export const SETTINGS_CHOICE_RADIO_CLASS =
+  "mt-0.5 h-4 w-4 shrink-0 data-[checked]:border-primary data-[checked]:bg-primary data-[checked]:text-primary-foreground dark:data-[checked]:bg-primary";
 
 /** Inline code in option descriptions and About copy. */
 export const SETTINGS_CODE_CLASS =

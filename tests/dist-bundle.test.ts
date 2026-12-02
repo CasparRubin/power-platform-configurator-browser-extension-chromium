@@ -148,6 +148,11 @@ describe("dist/ bundle (post-build)", () => {
     expect(css).toContain(".data-\\[active\\]\\:font-semibold[data-active]");
     expect(css).toContain(".data-\\[active\\]\\:after\\:opacity-100[data-active]:after");
 
+    // Base UI's checked radios emit `data-checked`; the local arbitrary variant must compile
+    // so the primary circle (and its primary-foreground dot) is visible in light mode too.
+    expect(css).toContain(".data-\\[checked\\]\\:bg-primary[data-checked]");
+    expect(css).toContain(".data-\\[checked\\]\\:border-primary[data-checked]");
+
     expect(css).toContain("@media(prefers-reduced-motion:reduce)");
     expect(css).toContain("transition-duration:.01ms!important");
   });

@@ -1,6 +1,6 @@
 {
   "name": "power-platform-configurator",
-  "version": "3.11.1",
+  "version": "3.11.2",
   "private": true,
   "license": "AGPL-3.0-or-later",
   "type": "module",
@@ -33,24 +33,24 @@
   "devDependencies": {
     "@eslint/js": "^9.39.5",
     "@types/chrome": "^0.1.43",
-    "@types/node": "^22.20.5",
-    "@types/react": "^19.3.0",
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^5.2.0",
     "@vitest/coverage-v8": "^4.1.12",
-    "autoprefixer": "^10.6.2",
-    "esbuild": "^0.25.12",
+    "autoprefixer": "^10.7.1",
+    "esbuild": "^0.28.2",
     "eslint": "^9.39.5",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^7.1.1",
     "globals": "^15.15.0",
-    "postcss": "^8.5.32",
-    "prettier": "^3.9.10",
+    "postcss": "^8.5.34",
+    "prettier": "^3.10.1",
     "tailwindcss": "^3.4.19",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.72.1",
-    "vite": "^7.3.7",
+    "typescript-eslint": "^8.74.0",
+    "vite": "^7.3.8",
     "vitest": "^4.1.12"
   },
   "dependencies": {
@@ -58,13 +58,27 @@
     "@helvety/shared": "file:.helvety/packages/shared",
     "@helvety/ui": "file:.helvety/packages/ui",
     "class-variance-authority": "^0.7.1",
-    "lucide-react": "^1.65.0",
+    "lucide-react": "^1.86.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "overrides": {
-    "esbuild": "^0.25.12",
-    "@types/react": "^19.3.0",
+    "cross-spawn": "7.1.2",
+    "esbuild": "^0.28.2",
+    "fast-uri": "3.1.9",
+    "js-yaml": "4.3.2",
+    "systeminformation": "5.33.31",
+    "eslint-plugin-import-x": {
+      "minimatch": "11.0.10"
+    },
+    "brace-expansion@1": "1.1.22",
+    "postcss-nested": {
+      "postcss-selector-parser": "6.1.6"
+    },
+    "tailwindcss": {
+      "postcss-selector-parser": "6.1.6"
+    },
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "react": "$react",
     "react-dom": "$react-dom",

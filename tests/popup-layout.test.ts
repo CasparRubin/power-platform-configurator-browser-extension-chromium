@@ -40,6 +40,14 @@ describe("SETTINGS_CHOICE_RADIO_CLASS", () => {
     expect(SETTINGS_CHOICE_RADIO_CLASS).toMatch(/h-4/);
     expect(SETTINGS_CHOICE_RADIO_CLASS).toMatch(/w-4/);
   });
+
+  it("styles the checked circle with the primary surface in light and dark mode", () => {
+    // Tailwind 3.4 does not compile the vendored `data-checked:` shorthand.
+    // `data-[checked]` targets Base UI's actual attribute and must override dark:bg-input/30.
+    expect(SETTINGS_CHOICE_RADIO_CLASS).toContain("data-[checked]:border-primary");
+    expect(SETTINGS_CHOICE_RADIO_CLASS).toContain("data-[checked]:bg-primary");
+    expect(SETTINGS_CHOICE_RADIO_CLASS).toContain("dark:data-[checked]:bg-primary");
+  });
 });
 
 describe("popup notification layout tokens", () => {
