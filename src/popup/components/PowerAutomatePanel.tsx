@@ -1,4 +1,4 @@
-import { RadioGroup } from "@helvety/ui/radio-group";
+import { RadioGroup } from "../radio-group";
 import type { EnforcementPreference } from "../../constants";
 import {
   SETTINGS_CODE_CLASS,

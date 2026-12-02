@@ -8,7 +8,7 @@ import {
   TAB_PANEL_HOST_CLASS,
 } from "./popup-layout";
 import { usePopupTheme } from "@helvety/extension-chrome/use-popup-theme";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@helvety/ui/tabs";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "./tabs";
 import {
   DEFAULT_ENFORCEMENT_PREFERENCE,
   DEFAULT_POWERAPPS_HIDDEN_FIELDS,

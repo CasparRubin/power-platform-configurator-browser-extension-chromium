@@ -1,5 +1,5 @@
 import { Label } from "@helvety/ui/label";
-import { RadioGroupItem } from "@helvety/ui/radio-group";
+import { RadioGroupItem } from "../radio-group";
 import type { ReactNode } from "react";
 import {
   SETTINGS_CHOICE_DESCRIPTION_CLASS,

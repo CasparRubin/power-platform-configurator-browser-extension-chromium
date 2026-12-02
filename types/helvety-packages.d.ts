@@ -50,33 +50,3 @@ declare module "@helvety/ui/label" {
   import type { ComponentProps, JSX } from "react";
   export function Label(props: ComponentProps<"label">): JSX.Element;
 }
-
-declare module "@helvety/ui/radio-group" {
-  import type { ComponentProps, JSX } from "react";
-  export const RadioGroup: (
-    props: ComponentProps<"div"> & {
-      value?: string;
-      disabled?: boolean;
-      onValueChange?: (value: string) => void;
-    },
-  ) => JSX.Element;
-  export const RadioGroupItem: (
-    props: ComponentProps<"button"> & {
-      value: string;
-    },
-  ) => JSX.Element;
-}
-
-declare module "@helvety/ui/tabs" {
-  import type { ComponentProps, JSX } from "react";
-  export const Tabs: (
-    props: ComponentProps<"div"> & {
-      defaultValue?: string;
-      value?: string;
-      onValueChange?: (value: string) => void;
-    },
-  ) => JSX.Element;
-  export const TabsList: (props: ComponentProps<"div">) => JSX.Element;
-  export const TabsTrigger: (props: ComponentProps<"button"> & { value: string }) => JSX.Element;
-  export const TabsContent: (props: ComponentProps<"div"> & { value: string }) => JSX.Element;
-}

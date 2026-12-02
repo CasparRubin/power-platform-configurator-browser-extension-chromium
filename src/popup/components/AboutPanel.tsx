@@ -1,6 +1,6 @@
 import { GitBranch, Package, Palette, Workflow } from "lucide-react";
 import type { ThemePreference } from "@helvety/extension-chrome/theme-preference";
-import { RadioGroup } from "@helvety/ui/radio-group";
+import { RadioGroup } from "../radio-group";
 import {
   DEVELOPER_NAME,
   DEVELOPER_URL,

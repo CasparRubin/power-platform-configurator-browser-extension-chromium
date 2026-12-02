@@ -89,7 +89,7 @@ describe("popup shell, settings, header, and About section", () => {
     const app = readSource("src/popup/App.tsx");
 
     for (const source of [paPanel, appsPanel, aboutPanel]) {
-      expect(source).toContain("@helvety/ui/radio-group");
+      expect(source).toContain("../radio-group");
       expect(source).toContain("SettingsChoiceRow");
       expect(source).toContain("SETTINGS_RADIO_GROUP_CLASS");
       expect(source).not.toContain("popupChoiceRowClass");
