@@ -3,7 +3,7 @@ import { defineConfig } from "vitest/config";
 /**
  * Coverage is scoped to modules exercised directly by unit tests. Browser entry points
  * (`background`, `content`, `content-powerapps`), the Power Apps injection bridge,
- * the React popup shell/components, `persist-policy-preference.ts`, and `policy-popup-log.ts`
+ * the React popup shell/components, local tabs and radio primitives, `persist-policy-preference.ts`, and `policy-popup-log.ts`
  * are excluded so thresholds reflect logic executed in Node. Popup source structure (layout,
  * SettingsChoiceRow, SettingsBusyHint, tab host, notification region) is guarded by
  * `tests/popup-chrome.test.ts`,
@@ -34,6 +34,8 @@ export default defineConfig({
         "src/content-powerapps.ts",
         "src/popup/App.tsx",
         "src/popup/popup-layout.ts",
+        "src/popup/tabs.tsx",
+        "src/popup/radio-group.tsx",
         "src/popup/main.tsx",
         "src/popup/persist-policy-preference.ts",
         "src/popup/policy-popup-log.ts",
